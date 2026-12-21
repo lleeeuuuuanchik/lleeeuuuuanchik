@@ -1,23 +1,25 @@
-# Yo, I`m Levan Lazarov, frontend developer from Vladikavkaz
+<div align="center">
 
-<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExOTZrYXQ3MnR4OW0ycTdkeG8xZXJ4bHE0eWZtMHJlNDA5MzloYmM3NCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l0HU49MXasr6juD0A/giphy.gif" />
+# Levan Lazarov
 
-<!-- Technologies -->
+**Frontend developer & programming teacher**
 
-## The technology stack that I use
+![Vue](https://img.shields.io/badge/Vue_3-102a29?style=for-the-badge&logo=vuedotjs) ![Nuxt](https://img.shields.io/badge/Nuxt-102a29?style=for-the-badge&logo=nuxt) ![JavaScript](https://img.shields.io/badge/JavaScript-102a29?style=for-the-badge&logo=javascript)
 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Nuxtjs](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxtdotjs&logoColor=#00DC82)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+</div>
 
-<!-- Social networks -->
+I build dashboards and business tools with Vue and Nuxt. I also teach JavaScript, from the first click handler to a full Vue app.
 
-## My social networks
+### What I work on
 
-<a href="https://t.me/lleeeuuuuanchik"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"></a>
+| Area | What I build |
+| :--- | :--- |
+| **Speech analytics** | Dashboards that show which calls lead to bookings and where customers drop off |
+| **Agriculture** | Interactive orchard maps that let teams navigate from a plot down to a single row |
+| **Teaching** | Hands-on exercises with browser events, APIs and Vue components |
+
+**My toolkit** &nbsp; · &nbsp; Pinia &nbsp; / &nbsp; Tailwind CSS &nbsp; / &nbsp; Chart.js &nbsp; / &nbsp; Vite
+
+---
+
+[![Message me on Telegram](https://img.shields.io/badge/Message_me_on_Telegram-187DA8?style=flat-square&logo=telegram&logoColor=white)](https://t.me/lleeeuuuuanchik)
