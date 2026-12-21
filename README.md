@@ -4,7 +4,7 @@
 
 ![Vue, Nuxt, JavaScript, HTML, CSS, Tailwind, Vite, Node.js and Git](https://skillicons.dev/icons?i=vue,nuxtjs,js,html,css,tailwind,vite,nodejs,git&theme=dark)
 
-**[Telegram](https://t.me/lleeeuuuuanchik)**   ·   [Projects](#selected-projects)   ·   [Toolkit](#toolkit)   ·   [Activity](#activity)
+**[Telegram](https://t.me/lleeeuuuuanchik)**   ·   [Projects](#selected-projects)   ·   [Toolkit](#toolkit)
 
 </div>
 
@@ -34,8 +34,3 @@ A few of the projects I’ve worked on across different industries.
 | **Forms** | ![Vuelidate](https://img.shields.io/badge/Vuelidate-A55035?style=flat) ![Maska](https://img.shields.io/badge/Maska-A55035?style=flat) |
 | **Tools & automation** | ![Node.js](https://img.shields.io/badge/Node.js-266583?style=flat) ![Telegram Bot API](https://img.shields.io/badge/Telegram%20Bot%20API-266583?style=flat) ![Git](https://img.shields.io/badge/Git-266583?style=flat) ![Vite](https://img.shields.io/badge/Vite-266583?style=flat) ![Bash](https://img.shields.io/badge/Bash-266583?style=flat) |
 | **Learning** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat) |
-
-## Activity
-
-![Contribution timeline](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lleeeuuuuanchik&theme=vue)
-
