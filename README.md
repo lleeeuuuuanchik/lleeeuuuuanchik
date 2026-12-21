@@ -4,34 +4,25 @@
 
 ![Vue, Nuxt, JavaScript, HTML, CSS, Tailwind, Vite, Node.js and Git](https://skillicons.dev/icons?i=vue,nuxtjs,js,html,css,tailwind,vite,nodejs,git&theme=dark)
 
-**[Telegram](https://t.me/lleeeuuuuanchik)**   ·   [Toolkit](#toolkit)   ·   [Activity](#activity)
+**[Telegram](https://t.me/lleeeuuuuanchik)**   ·   [Projects](#selected-projects)   ·   [Toolkit](#toolkit)   ·   [Activity](#activity)
 
 </div>
 
-## From phone calls to booked appointments
+## Hi, I’m Levan
 
-I build interfaces for speech analytics. The question I want a clinic manager to answer is simple. **Which calls could have ended in a booking, and what got in the way?**
+I’m a frontend developer and programming teacher. I build web apps and websites with **Vue and Nuxt**, from online stores and clinic websites to tools for managing orchards and working with AI.
 
-| 01  /  Listen | 02  /  Classify | 03  /  Investigate |
-| --- | --- | --- |
-| Start with a call transcript and a short summary. | Separate new requests from reminders, cancellations and transfers. | Compare booking rates by operator and drill into reasons for missed bookings. |
+I like interfaces that let people move from the big picture to one precise detail. On an orchard map, that means going from an entire farm to a single row of trees. In my classroom, we start with a single JavaScript event and build up to a complete Vue app.
 
-<details>
-<summary><b>Inside the metric</b> · Why the denominator matters</summary>
+## Selected projects
 
-Imagine 100 calls. Of those, 40 are appointment reminders. Of the 60 new requests, 30 lead to bookings.
+A few of the projects I’ve worked on across different industries.
 
-Dividing by all calls gives **30%**. Restricting the denominator to new requests gives **50%**. Same team, same calls, different question.
-
-That's why I want the dashboard to show the counts behind each rate.
-
-</details>
-
-### Beyond the dashboard
-
-🌱 **Agriculture** · I build interactive maps that take orchard teams from a whole plot down to a single row.
-
-🎓 **Teaching** · I teach JavaScript and Vue through small working apps, from the first browser event to shared state.
+| Web applications | Healthcare | Websites & stores |
+| :--- | :--- | :--- |
+| [**Agro ERP** ↗](https://agro-erp.ru/) | [**NGC Clinic** ↗](https://ngc-clinic.ru/) | [**Obolochka Store** ↗](https://obolochkastore.ru/) |
+| [**Agents Place** ↗](https://agents-place.com/) | [**Mega Clinic** ↗](http://mega-clinic.ru/) | [**Design Collector** ↗](https://design-collector.ru/) |
+| [**Dzyrd** ↗](https://dzyrd.io/#questions) | [**Klinika Status** ↗](https://klinikastatus.ru/) | [**Seneca People** ↗](https://senecapeople.ru/) |
 
 ## Toolkit
 
