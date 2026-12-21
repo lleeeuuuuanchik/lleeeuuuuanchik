@@ -2,11 +2,13 @@
 
 <img width="100%" alt="Levan Lazarov · Frontend developer and programming teacher" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2538,55:087E83,100:35D6A0&height=195&section=header&text=Levan%20Lazarov&fontSize=54&fontColor=FFFFFF&fontAlignY=35&desc=Frontend%20Developer%20%20%2F%20%20Programming%20Teacher&descAlignY=56&descSize=17"/>
 
+![I build dashboards, map orchards and teach JavaScript](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=1600&color=16B59B&center=true&vCenter=true&width=650&lines=%3E+I+turn+phone+calls+into+dashboards.;%3E+I+map+orchards+down+to+the+last+row.;%3E+I+teach+JavaScript+and+Vue.)
+
 ![Vue, Nuxt, JavaScript, HTML, CSS, Tailwind, Vite, Node.js and Git](https://skillicons.dev/icons?i=vue,nuxtjs,js,html,css,tailwind,vite,nodejs,git&theme=dark)
 
 </div>
 
-I build dashboards and business tools with Vue and Nuxt. I also teach JavaScript, from the first click handler to a full Vue app.
+
 
 ## 🧰 Toolkit
 
@@ -26,6 +28,10 @@ I build dashboards and business tools with Vue and Nuxt. I also teach JavaScript
 | **Speech analytics** | Dashboards that show which calls lead to bookings and where customers drop off |
 | **Agriculture** | Interactive orchard maps that let teams navigate from a plot down to a single row |
 | **Teaching** | Hands-on exercises with browser events, APIs and Vue components |
+
+## 📈 GitHub activity
+
+![Contribution timeline](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lleeeuuuuanchik&theme=vue)
 
 <div align="center">
 
