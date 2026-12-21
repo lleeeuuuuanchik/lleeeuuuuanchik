@@ -1,16 +1,39 @@
+![Levan Lazarov · Frontend developer and educator](./signal.svg)
+
 <div align="center">
-
-<img width="100%" alt="Levan Lazarov · Frontend developer and programming teacher" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2538,55:087E83,100:35D6A0&height=195&section=header&text=Levan%20Lazarov&fontSize=54&fontColor=FFFFFF&fontAlignY=35&desc=Frontend%20Developer%20%20%2F%20%20Programming%20Teacher&descAlignY=56&descSize=17"/>
-
-![I build dashboards, map orchards and teach JavaScript](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=1600&color=16B59B&center=true&vCenter=true&width=650&lines=%3E+I+turn+phone+calls+into+dashboards.;%3E+I+map+orchards+down+to+the+last+row.;%3E+I+teach+JavaScript+and+Vue.)
 
 ![Vue, Nuxt, JavaScript, HTML, CSS, Tailwind, Vite, Node.js and Git](https://skillicons.dev/icons?i=vue,nuxtjs,js,html,css,tailwind,vite,nodejs,git&theme=dark)
 
+**[Telegram](https://t.me/lleeeuuuuanchik)**   ·   [Toolkit](#toolkit)   ·   [Activity](#activity)
+
 </div>
 
+## From phone calls to booked appointments
 
+I build interfaces for speech analytics. The question I want a clinic manager to answer is simple. **Which calls could have ended in a booking, and what got in the way?**
 
-## 🧰 Toolkit
+| 01  /  Listen | 02  /  Classify | 03  /  Investigate |
+| --- | --- | --- |
+| Start with a call transcript and a short summary. | Separate new requests from reminders, cancellations and transfers. | Compare booking rates by operator and drill into reasons for missed bookings. |
+
+<details>
+<summary><b>Inside the metric</b> · Why the denominator matters</summary>
+
+Imagine 100 calls. Of those, 40 are appointment reminders. Of the 60 new requests, 30 lead to bookings.
+
+Dividing by all calls gives **30%**. Restricting the denominator to new requests gives **50%**. Same team, same calls, different question.
+
+That's why I want the dashboard to show the counts behind each rate.
+
+</details>
+
+### Beyond the dashboard
+
+🌱 **Agriculture** · I build interactive maps that take orchard teams from a whole plot down to a single row.
+
+🎓 **Teaching** · I teach JavaScript and Vue through small working apps, from the first browser event to shared state.
+
+## Toolkit
 
 | Area | Technologies |
 | :--- | :--- |
@@ -21,22 +44,7 @@
 | **Tools & automation** | ![Node.js](https://img.shields.io/badge/Node.js-266583?style=flat) ![Telegram Bot API](https://img.shields.io/badge/Telegram%20Bot%20API-266583?style=flat) ![Git](https://img.shields.io/badge/Git-266583?style=flat) ![Vite](https://img.shields.io/badge/Vite-266583?style=flat) ![Bash](https://img.shields.io/badge/Bash-266583?style=flat) |
 | **Learning** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat) |
 
-## 🛠️ What I work on
-
-| Area | What I build |
-| :--- | :--- |
-| **Speech analytics** | Dashboards that show which calls lead to bookings and where customers drop off |
-| **Agriculture** | Interactive orchard maps that let teams navigate from a plot down to a single row |
-| **Teaching** | Hands-on exercises with browser events, APIs and Vue components |
-
-## 📈 GitHub activity
+## Activity
 
 ![Contribution timeline](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lleeeuuuuanchik&theme=vue)
 
-<div align="center">
-
-[![Message me on Telegram](https://img.shields.io/badge/Message_me_on_Telegram-187DA8?style=flat-square&logo=telegram&logoColor=white)](https://t.me/lleeeuuuuanchik)
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2538,55:087E83,100:35D6A0&height=85&section=footer"/>
-
-</div>
